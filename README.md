@@ -1,2 +1,2 @@
 # solid-giggle
-This isms first repository 
+This is my first repository 
